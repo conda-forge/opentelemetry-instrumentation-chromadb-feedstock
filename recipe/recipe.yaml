@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: opentelemetry-instrumentation-chromadb
-  version: "0.64.1"
+  version: "0.64.2"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/opentelemetry_instrumentation_chromadb-${{ version }}.tar.gz
-  sha256: bec7851eda9c3c7c63fdc002285703f11b78e990c08b81504727ae80c3fba613
+  sha256: d9c9bbbaf24b7faa791ea60581bc535b0a96c962f7ced314cfcd32392b919f6a
 
 build:
   number: 0
